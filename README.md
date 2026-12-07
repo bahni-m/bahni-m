@@ -1,31 +1,39 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif"><img src="assets/hero-light.gif" alt="I set up teams of AI bots for business owners. Building a business with agents. Ex-AI PM, super apps." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif"><img src="assets/hero-light.gif" alt="I build agents that write, design and ship content. I set up teams of AI bots for business owners. Building a business with agents." width="100%"></picture>
 </p>
 
-### / what I'm building
+**Building a business with agents.** My businesses run on me plus 10 AI agents. Each one has one job: research and copy, content and visuals, sales, the numbers, ops. Every morning they report in, and I approve the steps that matter. I share the journey on Threads as [@bahni_m](https://www.threads.com/@bahni_m).
 
-Most of my days go into two things: setting up teams of AI agents for business owners at
-[sapa.agency](https://sapa.agency/?utm_source=github&utm_medium=readme&utm_campaign=peakspec-v2&utm_content=peakspec-card#book),
-and the machine behind my own brands. Each agent gets one job.
+<table>
+  <tr>
+    <td rowspan="5" valign="top"><b>Founder</b></td>
+    <td><a href="https://sapa.agency/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=founder">sapa.agency</a></td>
+    <td>AI agents that bring in customers, done for you.</td>
+  </tr>
+  <tr>
+    <td><a href="https://kontenstudio.id/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=founder">kontenstudio.id</a></td>
+    <td>Content engine for social media: AI drafts every post, a person checks it.</td>
+  </tr>
+  <tr>
+    <td><a href="https://peakspec.xyz">peakspec.xyz</a></td>
+    <td>PM toolkit: <a href="https://github.com/peakspec/marshal">marshal</a>, an open-source team of AI agents for product work.</td>
+  </tr>
+  <tr>
+    <td><a href="https://aibuilders.id/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=founder">aibuilders.id</a></td>
+    <td>Indonesian AI builders community and classes: build AI apps people actually use.</td>
+  </tr>
+  <tr>
+    <td><a href="https://sniv.social/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=founder">sniv.social</a></td>
+    <td>Free social media audit: paste a handle, get the one thing holding the brand back.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Co&#8209;founder</b></td>
+    <td><a href="https://grupy.chat/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=co-founder">grupy.chat</a></td>
+    <td>AI summaries of WhatsApp groups, plus member export to CSV.</td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://aibuilders.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aibuilders-dark.png"><img src="assets/card-aibuilders-light.png" alt="aibuilders.id: Learn, Build, Get built" width="32%"></picture></a>
-  <a href="https://kontenstudio.agency"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kontenstudio-dark.png"><img src="assets/card-kontenstudio-light.png" alt="Konten Studio: the content product I build in public" width="32%"></picture></a>
-</p>
-
-### / my team
-
-aibuilders.id runs on me plus 9 AI agents. Each one has one job: research and copy, content and visuals, sales, the numbers, ops. Every morning they report in and their work gets reviewed.
-
-It's the setup I build for business owners at [sapa.agency](https://sapa.agency/?utm_source=github&utm_medium=readme&utm_campaign=peakspec-v2&utm_content=team-line), with the same rule: I approve the steps that matter.
-
-### / results on threads
-
-The brands my pipelines run, straight from Threads Insights. Refreshed every 2 days, same numbers as [kontenstudio.agency](https://kontenstudio.agency).
-
-<p align="center">
-  <a href="https://kontenstudio.agency"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.png"><img src="assets/results-light.png" alt="Threads results: see src/results.json for the latest numbers" width="100%"></picture></a>
-</p>
+[Threads](https://www.threads.com/@bahni_m) · [LinkedIn](https://www.linkedin.com/in/bahni/)
 
 ### / open tools for agent users
 
@@ -47,15 +55,6 @@ Before agents, I led AI products across mobility, travel, govtech, enterprise an
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.png"><img src="assets/stats-light.png" alt="15+ MVPs in 12 months, 1M+ contents tagged, 90% less account hijacking, AI products since 2019" width="100%"></picture>
-</p>
-
-<p align="center">
-  <a href="https://sapa.agency/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=badge#book"><img src="https://img.shields.io/badge/sapa.agency-150DF7?style=for-the-badge" alt="sapa.agency"></a>
-  <a href="https://aibuilders.id"><img src="https://img.shields.io/badge/aibuilders.id-1A1714?style=for-the-badge" alt="aibuilders.id"></a>
-  <a href="https://kontenstudio.agency"><img src="https://img.shields.io/badge/kontenstudio.agency-E8511F?style=for-the-badge" alt="kontenstudio.agency"></a>
-  <a href="https://www.threads.com/@bahni_m"><img src="https://img.shields.io/badge/Threads-@bahni__m-1A1714?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"></a>
-  <a href="https://www.linkedin.com/in/bahni/"><img src="https://img.shields.io/badge/LinkedIn-bahni-1A1714?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://sniv.social/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=badge"><img src="https://img.shields.io/badge/sniv.social-1A1714?style=for-the-badge" alt="sniv.social"></a>
 </p>
 
 <sub>Images are rendered from HTML in <a href="src/">src/</a> (Playwright + rough.js). The avatar is an AI-drawn portrait of me.</sub>

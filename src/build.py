@@ -220,11 +220,12 @@ def render(jobs, out=OUT):
                 pg.wait_for_selector("body[data-ready]"); pg.wait_for_timeout(250)
                 pg.locator("#frame").screenshot(path=str(out / f"{name}-{theme}.png"))
                 pg.close()
-            f.unlink()
+            if name != "hero": f.unlink()  # gif.py animates _hero.html (gitignored)
         b.close()
 
 if __name__ == "__main__":
-    jobs = {"hero": HERO, "card-sapa": card_sapa(), "stack": STACKIMG, "stats": STATSIMG}
+    jobs = {"hero": HERO, "stack": STACKIMG, "stats": STATSIMG}
     if AB.exists() and KS.exists(): jobs.update(cards())  # logo kits live outside the repo; skip those cards when absent
+    if SA.exists(): jobs["card-sapa"] = card_sapa()  # no Sapa logo files yet
     render(jobs)
     print("ok", sorted(x.name for x in OUT.iterdir()))
