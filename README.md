@@ -1,14 +1,14 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif"><img src="assets/hero-light.gif" alt="I set up teams of AI bots for business owners. Building peakspec and aibuilders.id. Ex-AI PM, super apps." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif"><img src="assets/hero-light.gif" alt="I set up teams of AI bots for business owners. Building a business with agents. Ex-AI PM, super apps." width="100%"></picture>
 </p>
 
 ### / what I'm building
 
-Most of my days go into two things: setting up teams of AI bots for business owners,
-and the machine behind my own brands. Each bot gets one job.
+Most of my days go into two things: setting up teams of AI agents for business owners at
+[sapa.agency](https://sapa.agency/?utm_source=github&utm_medium=readme&utm_campaign=peakspec-v2&utm_content=peakspec-card#book),
+and the machine behind my own brands. Each agent gets one job.
 
 <p align="center">
-  <a href="https://peakspec.xyz/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=peakspec-card#book"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-peakspec-dark.png"><img src="assets/card-peakspec-light.png" alt="peakspec: your own team of AI bots. You approve the steps that matter." width="32%"></picture></a>
   <a href="https://aibuilders.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aibuilders-dark.png"><img src="assets/card-aibuilders-light.png" alt="aibuilders.id: Learn, Build, Get built" width="32%"></picture></a>
   <a href="https://kontenstudio.agency"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kontenstudio-dark.png"><img src="assets/card-kontenstudio-light.png" alt="Konten Studio: the content product I build in public" width="32%"></picture></a>
 </p>
@@ -17,7 +17,7 @@ and the machine behind my own brands. Each bot gets one job.
 
 aibuilders.id runs on me plus 9 AI agents. Each one has one job: research and copy, content and visuals, sales, the numbers, ops. Every morning they report in and their work gets reviewed.
 
-It's the setup I build for business owners at peakspec.xyz, with the same rule: I approve the steps that matter.
+It's the setup I build for business owners at [sapa.agency](https://sapa.agency/?utm_source=github&utm_medium=readme&utm_campaign=peakspec-v2&utm_content=team-line), with the same rule: I approve the steps that matter.
 
 ### / results on threads
 
@@ -50,7 +50,7 @@ Before agents, I led AI products across mobility, travel, govtech, enterprise an
 </p>
 
 <p align="center">
-  <a href="https://peakspec.xyz/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=badge#book"><img src="https://img.shields.io/badge/peakspec.xyz-150DF7?style=for-the-badge" alt="peakspec.xyz"></a>
+  <a href="https://sapa.agency/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=badge#book"><img src="https://img.shields.io/badge/sapa.agency-150DF7?style=for-the-badge" alt="sapa.agency"></a>
   <a href="https://aibuilders.id"><img src="https://img.shields.io/badge/aibuilders.id-1A1714?style=for-the-badge" alt="aibuilders.id"></a>
   <a href="https://kontenstudio.agency"><img src="https://img.shields.io/badge/kontenstudio.agency-E8511F?style=for-the-badge" alt="kontenstudio.agency"></a>
   <a href="https://www.threads.com/@bahni_m"><img src="https://img.shields.io/badge/Threads-@bahni__m-1A1714?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"></a>

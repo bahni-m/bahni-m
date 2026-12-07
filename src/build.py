@@ -81,7 +81,7 @@ document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode()
 
 AVATAR = (HERE / "avatar.svg").read_text().replace("<svg ", '<svg class="avatar" ', 1)
 AB = SP / "ai-builders-id_logo/01-primary"
-PK = SP.parent.parent / "peakspec/prototype-peakspec-app/v3/design/brand-kit/logo"  # peakspec v3 brand kit (mark only)
+SA = SP.parent.parent / "bahni-m/sapa-landing/brand"  # Sapa logo (repo bahni-m/sapa-landing): no logo files yet, set them in card_sapa() before rendering
 KS = SP.parent.parent / "konten-studio/logo/01-primary"  # repo konten-studio/logo
 
 # ---------------- hero ----------------
@@ -106,7 +106,7 @@ h1 span{white-space:nowrap}
 """, body=f"""
 <div class="bar lbl"><span>/ <b>bahni-m</b> &nbsp;·&nbsp; field notes</span><span>Bogor, ID &nbsp;·&nbsp; UTC+7</span></div>
 <h1>I build <span id="w-agents">agents</span> that write, design &amp; <span id="w-ship">ship content</span>.</h1>
-<p class="sub">I set up teams of AI bots for business owners. Building <b>peakspec</b> + <b>aibuilders.id</b>.</p>
+<p class="sub">I set up teams of AI bots for business owners. Building a <b>business with agents</b>.</p>
 <div class="win fig1" id="win"><div class="chrome">[ FIG. 1 ]</div><div class="body dotgrid"></div>{AVATAR}</div>
 <div class="hand" id="n-me" style="left:430px;top:390px">that's me, the human gate</div>
 <div class="flow">
@@ -159,11 +159,11 @@ def cards():
   const n=box('note'); arrow([[n.x+n.w*0.35,n.y+n.h+4],[n.x+n.w*0.2,n.y+n.h+40],[n.x-34,n.y+n.h+48]],v('--ballpoint'),43);
 """)}
 
-def card_peakspec():
-    return card(7, PK / "mark-ink.svg", PK / "mark-white.svg", 52,
-    'Your own team of <span id="hl">AI bots</span>',
-    "Set up for you, on the AI plans you already pay for. Each bot gets one job, and you approve the steps that matter.",
-    "peakspec.xyz", ("set up for you", "right:44px;top:70px"), """
+def card_sapa():
+    return card(7, SA / "logo-ink.svg", SA / "logo-white.svg", 52,
+    'Your own team of <span id="hl">AI agents</span>',
+    "Done for you, on the AI plans you already pay for. Each agent gets one job, and you approve the steps that matter.",
+    "sapa.agency", ("set up for you", "right:44px;top:70px"), """
   squiggle(box('hl'),v('--marker'),71,0);
   const n=box('note'); arrow([[n.x+n.w*0.35,n.y+n.h+4],[n.x+n.w*0.2,n.y+n.h+40],[n.x-34,n.y+n.h+48]],v('--ballpoint'),73);
 """)
@@ -224,7 +224,7 @@ def render(jobs, out=OUT):
         b.close()
 
 if __name__ == "__main__":
-    jobs = {"hero": HERO, "card-peakspec": card_peakspec(), "stack": STACKIMG, "stats": STATSIMG}
+    jobs = {"hero": HERO, "card-sapa": card_sapa(), "stack": STACKIMG, "stats": STATSIMG}
     if AB.exists() and KS.exists(): jobs.update(cards())  # logo kits live outside the repo; skip those cards when absent
     render(jobs)
     print("ok", sorted(x.name for x in OUT.iterdir()))
