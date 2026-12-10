@@ -7,11 +7,11 @@
 <table>
   <tr>
     <td rowspan="5" valign="top"><b>Founder</b></td>
-    <td><a href="https://sapa.agency/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=founder">sapa.agency</a></td>
+    <td><a href="https://sapa.agency/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=sapa&amp;utm_content=founder">sapa.agency</a></td>
     <td>AI agents that bring in customers, done for you.</td>
   </tr>
   <tr>
-    <td><a href="https://kontenstudio.id/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=founder">kontenstudio.id</a></td>
+    <td><a href="https://kontenstudio.id/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=sapa&amp;utm_content=founder">kontenstudio.id</a></td>
     <td>Content engine for social media: AI drafts every post, a person checks it.</td>
   </tr>
   <tr>
@@ -19,16 +19,16 @@
     <td>PM toolkit: <a href="https://github.com/peakspec/marshal">marshal</a>, an open-source team of AI agents for product work.</td>
   </tr>
   <tr>
-    <td><a href="https://aibuilders.id/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=founder">aibuilders.id</a></td>
+    <td><a href="https://aibuilders.id/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=sapa&amp;utm_content=founder">aibuilders.id</a></td>
     <td>Indonesian AI builders community and classes: build AI apps people actually use.</td>
   </tr>
   <tr>
-    <td><a href="https://sniv.social/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=founder">sniv.social</a></td>
+    <td><a href="https://sniv.social/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=sapa&amp;utm_content=founder">sniv.social</a></td>
     <td>Free social media audit: paste a handle, get the one thing holding the brand back.</td>
   </tr>
   <tr>
     <td valign="top"><b>Co&#8209;founder</b></td>
-    <td><a href="https://grupy.chat/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=peakspec-v2&amp;utm_content=co-founder">grupy.chat</a></td>
+    <td><a href="https://grupy.chat/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=sapa&amp;utm_content=co-founder">grupy.chat</a></td>
     <td>AI summaries of WhatsApp groups, plus member export to CSV.</td>
   </tr>
 </table>
