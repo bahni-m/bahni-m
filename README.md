@@ -6,7 +6,7 @@
 
 <table>
   <tr>
-    <td rowspan="5" valign="top"><b>Founder</b></td>
+    <td rowspan="6" valign="top"><b>Founder</b></td>
     <td><a href="https://sapa.agency/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=sapa&amp;utm_content=founder">sapa.agency</a></td>
     <td>AI agents that bring in customers, done for you.</td>
   </tr>
@@ -27,9 +27,18 @@
     <td>Free social media audit: paste a handle, get the one thing holding the brand back.</td>
   </tr>
   <tr>
+    <td><a href="https://tsl.ai.id/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=tsl&amp;utm_content=founder">tsl.ai.id</a></td>
+    <td>The Sales Lab: ready-made AI agents for owners who sell, a new pack at every meetup.</td>
+  </tr>
+  <tr>
     <td valign="top"><b>Co&#8209;founder</b></td>
     <td><a href="https://grupy.chat/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=sapa&amp;utm_content=co-founder">grupy.chat</a></td>
     <td>AI summaries of WhatsApp groups, plus member export to CSV.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Contributor</b></td>
+    <td><a href="https://seira.bot/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=seira&amp;utm_content=contributor">seira.bot</a></td>
+    <td>Your own team of AI agents: a free, open-source app to give each bot a job and approve the steps that matter.</td>
   </tr>
 </table>
 
