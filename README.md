@@ -18,7 +18,7 @@ I set up the agent with you in one session, then tune it for about 30 days on yo
 | [Comment replies](https://sapa.agency/agents/comment-replies/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) | Drafts a reply to every Instagram, Facebook and Threads comment for your team to approve |
 | [Outreach](https://sapa.agency/agents/outreach/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) | Finds people on Threads who fit your customer profile and drafts a reply for each |
 
-**[Book a 15-min fit call](https://cal.com/bahni-m/15min)** · [Pricing](https://sapa.agency/pricing/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) · [Setups so far](https://sapa.agency/work/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire)
+**[Book a 15-min fit call](https://cal.com/bahni-m/15min)** · [Pricing](https://sapa.agency/pricing/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) · [Setups so far](https://sapa.agency/work/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) · [Hire on Upwork](https://www.upwork.com/freelancers/~01d9302baa5520a79f)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-building-dark.png"><img src="assets/h-building-light.png" alt="building" width="100%"></picture>
 
