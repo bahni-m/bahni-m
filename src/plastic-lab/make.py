@@ -225,25 +225,37 @@ B_STACK_CSS = B_TOK + """
 .hd{position:absolute;left:48px;top:34px;font:800 34px/1 Inter,sans-serif;letter-spacing:-.035em}
 .hd .pxw{font-family:"TSL Lab Serif",Georgia,serif;font-weight:400;font-size:1.18em;color:var(--cobt);letter-spacing:0}
 .tag{position:absolute;right:48px;top:44px;font:500 13px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
-.cells{position:absolute;left:48px;right:48px;top:96px;display:grid;grid-template-columns:repeat(8,1fr);gap:12px}
-.cell{height:132px;background:var(--card);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;box-shadow:0 10px 22px -14px var(--shadow)}
-.cell svg.lg{height:48px;width:58px}
-.cell span{font:600 14px/1 Inter,sans-serif;white-space:nowrap}
-.cell.hero{background:var(--cob);border-color:var(--cob)} .cell.hero span{color:#fff}
-.cell.hero .halo{width:66px;height:66px;margin:-9px 0;border-radius:14px;background:#F6F4EE;display:flex;align-items:center;justify-content:center}
+.cells{position:absolute;left:48px;right:48px;top:96px;display:grid;grid-template-columns:repeat(7,1fr);grid-auto-rows:128px;gap:12px}
+.cell{background:var(--card);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;box-shadow:0 10px 22px -14px var(--shadow)}
+.cell.w2{grid-column:span 2}
+.cell .lgs{display:flex;gap:12px;align-items:center;height:48px}
+.cell svg.lg{height:46px;width:54px} .cell img.app{width:48px;height:48px;border-radius:11px} :root[data-theme=dark] .cell img.app{box-shadow:0 0 0 1px rgba(242,241,236,.22)}
+.cell span.t{font:600 15px/1 Inter,sans-serif;white-space:nowrap}
+:root[data-theme=dark] .mono path{fill:#F2F1EC}
+.cell.hero{background:var(--cob);border-color:var(--cob)} .cell.hero span.t{color:#fff}
+.cell.hero .halo{width:64px;height:64px;margin:-8px 0;border-radius:14px;background:#F6F4EE;display:flex;align-items:center;justify-content:center}
 """
+def tile(logos, label, cls=""):
+    inner = "".join(l if l.startswith("<img") else (logo(l) if not l.startswith("mono:") else logo(l[5:]).replace('class="lg"','class="lg mono"')) for l in logos)
+    if "hero" in cls: inner = f'<span class="halo">{inner}</span>'
+    else: inner = f'<span class="lgs">{inner}</span>'
+    return f'<div class="cell {cls}">{inner}<span class="t">{label}</span></div>'
+STACK2 = [(["claude-icon"],"Claude Code","hero"),(['<img class="app" src="seira.png" alt="">'],"Seira",""),(["mono:openai-icon"],"Codex",""),
+          (["cloudflare-icon"],"Cloudflare · Workers · D1 · R2 · Email","w2"),(["mono:github-icon"],"GitHub",""),(["mono:linear-icon"],"Linear",""),
+          (["slack-icon"],"Slack",""),(["whatsapp-icon"],"WhatsApp",""),(["composio"],"Composio",""),(["typescript-icon"],"TypeScript",""),
+          (["nuxt-icon","vue"],"Nuxt · Vue",""),(["python"],"Python",""),(["playwright"],"Playwright","")]
 B_STACK_BODY = """
 <span class="pb" style="left:1160px;top:0;background:var(--cob)"></span><span class="pb" style="left:1180px;top:0;background:var(--cob)"></span><span class="pb" style="left:1180px;top:20px;background:var(--lime)"></span><span class="pb" style="left:1140px;top:0;background:var(--pink)"></span>
-<span class="pb" style="left:0;top:250px;background:var(--cob)"></span><span class="pb" style="left:20px;top:250px;background:var(--butter)"></span><span class="pb" style="left:0;top:230px;background:var(--lime)"></span>
-<div class="hd">The stack I use <span class="pxw">daily</span></div><div class="tag">/ stack · 8 tools</div>
-<div class="cells">""" + "".join((f'<div class="cell hero"><span class="halo">{logo(k)}</span><span>{t}</span></div>' if i == 0 else f'<div class="cell">{logo(k)}<span>{t}</span></div>') for i,(k,t) in enumerate(STACK)) + "</div>"
+<span class="pb" style="left:0;top:368px;background:var(--cob)"></span><span class="pb" style="left:20px;top:368px;background:var(--butter)"></span><span class="pb" style="left:0;top:348px;background:var(--lime)"></span>
+<div class="hd">The stack I use <span class="pxw">daily</span></div><div class="tag">/ stack · 13 tools</div>
+<div class="cells">""" + "".join(tile(*t) for t in STACK2) + "</div>"
 B_STACK_JS = "function setT(t){}"
 
 for name, (w, h, css, body, js) in {
     "heroA": (1200, 600, A_HERO_CSS, A_HERO_BODY, A_HERO_JS),
     "heroB": (1200, 600, B_HERO_CSS, B_HERO_BODY, B_HERO_JS),
     "stackA": (1200, 270, A_STACK_CSS, A_STACK_BODY, A_STACK_JS),
-    "stackB": (1200, 270, B_STACK_CSS, B_STACK_BODY, B_STACK_JS),
+    "stackB": (1200, 388, B_STACK_CSS, B_STACK_BODY, B_STACK_JS),
 }.items():
     (HERE / f"{name}.html").write_text(page(w, h, css, body, js))
 print("ok")

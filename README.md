@@ -71,7 +71,7 @@ I set up the agent with you in one session, then tune it for about 30 days on yo
 | **[prd-prompt-collection](https://github.com/ai-builders-id/prd-prompt-collection)** | PRD prompts that turn a spec into a working frontend prototype |
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png"><img src="assets/stack-light.png" alt="Claude Code, Cloudflare Workers and D1, Nuxt, Vue, TypeScript, Python, Playwright, git and cron" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png"><img src="assets/stack-light.png" alt="Claude Code, Seira, Codex, Cloudflare (Workers, D1, R2, Email), GitHub, Linear, Slack, WhatsApp, Composio, TypeScript, Nuxt and Vue, Python, Playwright" width="100%"></picture>
 </p>
 
 Before agents, I led AI products across mobility, travel, govtech, enterprise and martech.
