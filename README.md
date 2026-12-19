@@ -4,6 +4,20 @@
 
 **Building a business with agents.** My businesses run on me plus 10 AI agents. Each one has one job: research and copy, content and visuals, sales, the numbers, ops. Every morning they report in, and I approve the steps that matter. I share the journey on Threads as [@bahni_m](https://www.threads.com/@bahni_m).
 
+### / hire me: one AI agent for one customer-acquisition job
+
+I set up the agent with you in one session, then tune it for about 30 days on your real posts, chats or leads. A person on your team approves what matters, and the setup stays yours.
+
+| Agent | What it does |
+|---|---|
+| [Content](https://sapa.agency/agents/content/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) | Drafts scripts and posts, turns them into short videos and carousels, schedules them |
+| [WhatsApp booking & CRM](https://sapa.agency/agents/whatsapp-booking/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) | Answers booking messages, takes the slot, logs every customer, sends a daily recap |
+| [WhatsApp community](https://sapa.agency/agents/whatsapp-community/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) | Posts to your customer community from its own number |
+| [Comment replies](https://sapa.agency/agents/comment-replies/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) | Drafts a reply to every Instagram, Facebook and Threads comment for your team to approve |
+| [Outreach](https://sapa.agency/agents/outreach/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) | Finds people on Threads who fit your customer profile and drafts a reply for each |
+
+**[Book a 15-min fit call](https://cal.com/bahni-m/15min)** · [Pricing](https://sapa.agency/pricing/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) · [Setups so far](https://sapa.agency/work/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire)
+
 <table>
   <tr>
     <td rowspan="6" valign="top"><b>Founder</b></td>
