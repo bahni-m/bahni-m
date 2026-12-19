@@ -1,10 +1,12 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif"><img src="assets/hero-light.gif" alt="I build agents that write, design and ship content. I set up teams of AI bots for business owners. Building a business with agents." width="100%"></picture>
+  <a href="https://sapa.agency/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif"><img src="assets/hero-light.gif" alt="AI agents that bring in customers, done for you. One agent, one job; a person on your team approves what matters." width="100%"></picture></a>
 </p>
 
 **Building a business with agents.** My businesses run on me plus 10 AI agents. Each one has one job: research and copy, content and visuals, sales, the numbers, ops. Every morning they report in, and I approve the steps that matter. I share the journey on Threads as [@bahni_m](https://www.threads.com/@bahni_m).
 
-### / hire me: one AI agent for one customer-acquisition job
+<p><a href="https://cal.com/bahni-m/15min"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-book-dark.png"><img src="assets/cta-book-light.png" alt="Book a 15-min fit call" width="250"></picture></a> <a href="https://sapa.agency/pricing/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-pricing-dark.png"><img src="assets/cta-pricing-light.png" alt="Pricing" width="100"></picture></a> <a href="https://sapa.agency/work/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-work-dark.png"><img src="assets/cta-work-light.png" alt="Setups so far" width="140"></picture></a></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-hire-dark.png"><img src="assets/h-hire-light.png" alt="hire me: one AI agent for one customer-acquisition job" width="100%"></picture>
 
 I set up the agent with you in one session, then tune it for about 30 days on your real posts, chats or leads. A person on your team approves what matters, and the setup stays yours.
 
@@ -17,6 +19,8 @@ I set up the agent with you in one session, then tune it for about 30 days on yo
 | [Outreach](https://sapa.agency/agents/outreach/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) | Finds people on Threads who fit your customer profile and drafts a reply for each |
 
 **[Book a 15-min fit call](https://cal.com/bahni-m/15min)** · [Pricing](https://sapa.agency/pricing/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire) · [Setups so far](https://sapa.agency/work/?utm_source=github&utm_medium=readme&utm_campaign=sapa&utm_content=hire)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-building-dark.png"><img src="assets/h-building-light.png" alt="building" width="100%"></picture>
 
 <table>
   <tr>
@@ -58,7 +62,7 @@ I set up the agent with you in one session, then tune it for about 30 days on yo
 
 [Threads](https://www.threads.com/@bahni_m) · [LinkedIn](https://www.linkedin.com/in/bahni/)
 
-### / open tools for agent users
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.png"><img src="assets/h-tools-light.png" alt="open tools for agent users" width="100%"></picture>
 
 | Repo | What it does |
 |---|---|
@@ -66,13 +70,9 @@ I set up the agent with you in one session, then tune it for about 30 days on yo
 | **[code-with-quran](https://github.com/bahni-m/code-with-quran)** | Read the Qur'an, one ayah per prompt, while Claude Code works |
 | **[prd-prompt-collection](https://github.com/ai-builders-id/prd-prompt-collection)** | PRD prompts that turn a spec into a working frontend prototype |
 
-### / stack
-
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png"><img src="assets/stack-light.png" alt="Claude Code, Cloudflare Workers and D1, Nuxt, Vue, TypeScript, Python, Playwright, git and cron" width="100%"></picture>
 </p>
-
-### / before this
 
 Before agents, I led AI products across mobility, travel, govtech, enterprise and martech.
 
@@ -80,4 +80,4 @@ Before agents, I led AI products across mobility, travel, govtech, enterprise an
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.png"><img src="assets/stats-light.png" alt="15+ MVPs in 12 months, 1M+ contents tagged, 90% less account hijacking, AI products since 2019" width="100%"></picture>
 </p>
 
-<sub>Images are rendered from HTML in <a href="src/">src/</a> (Playwright + rough.js). The avatar is an AI-drawn portrait of me.</sub>
+<sub>Images are rendered from HTML in <a href="src/">src/</a> (Playwright). The avatar is an AI-drawn portrait of me.</sub>
